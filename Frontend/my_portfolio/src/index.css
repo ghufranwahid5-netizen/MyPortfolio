@@ -2,5 +2,7 @@
 body {
   /* background: #0f172a; /* slate-900 */
   /* color: #f1f5f9; */ */
+  html {
   scroll-behavior: smooth;
+  }
 }
