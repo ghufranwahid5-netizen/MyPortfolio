@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  FaGithub, FaExternalLinkAlt, FaReact, FaJava, FaNodeJs, FaDatabase, FaMobileAlt, FaShieldAlt 
+  FaGithub, FaExternalLinkAlt, FaReact, FaJava, FaNodeJs, FaMobileAlt
 } from 'react-icons/fa';
 import { 
   SiSpringboot, SiTailwindcss, SiMysql, SiJavascript, SiMongodb, SiFirebase 
@@ -23,8 +23,8 @@ const Projects = () => {
         { name: "MySQL", icon: <SiMysql /> },
         { name: "Tailwind", icon: <SiTailwindcss /> },
       ],
-      github: "https://github.com/yourusername/ecommerce",
-      live: "https://your-ecommerce-demo.com",
+      github: "https://github.com/ghufranwahid5-netizen",
+      live: null,
       featured: true,
     },
     {
@@ -37,7 +37,7 @@ const Projects = () => {
         { name: "JavaFX", icon: <FaJava /> },
         { name: "MySQL", icon: <SiMysql /> },
       ],
-      github: "https://github.com/yourusername/inventory-javafx",
+      github: "https://github.com/ghufranwahid5-netizen",
       live: null,
       featured: true,
     },
@@ -51,7 +51,7 @@ const Projects = () => {
         { name: "MongoDB", icon: <SiMongodb /> },
         { name: "JavaScript", icon: <SiJavascript /> },
       ],
-      github: "https://github.com/yourusername/task-api",
+      github: "https://github.com/ghufranwahid5-netizen",
       live: null,
       featured: false,
     },
@@ -64,8 +64,8 @@ const Projects = () => {
         { name: "React Native", icon: <FaMobileAlt /> },
         { name: "Firebase", icon: <SiFirebase /> },
       ],
-      github: "https://github.com/yourusername/fitness-app",
-      live: "https://your-fitness-demo.com",
+      github: "https://github.com/ghufranwahid5-netizen",
+      live: null,
       featured: false,
     },
     {
@@ -78,7 +78,7 @@ const Projects = () => {
         { name: "Java", icon: <FaJava /> },
         { name: "MySQL", icon: <SiMysql /> },
       ],
-      github: "https://github.com/yourusername/secure-auth",
+      github: "https://github.com/ghufranwahid5-netizen",
       live: null,
       featured: false,
     },
@@ -92,8 +92,8 @@ const Projects = () => {
         { name: "Tailwind", icon: <SiTailwindcss /> },
         { name: "JavaScript", icon: <SiJavascript /> },
       ],
-      github: "https://github.com/yourusername/portfolio",
-      live: "https://your-portfolio.com",
+      github: "https://github.com/ghufranwahid5-netizen/MyPortfolio",
+      live: null,
       featured: false,
     },
   ];
@@ -290,7 +290,7 @@ const Projects = () => {
             </div>
           </div>
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/ghufranwahid5-netizen"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white font-medium rounded-xl transition-all hover:scale-105 shadow-lg shadow-blue-500/30"

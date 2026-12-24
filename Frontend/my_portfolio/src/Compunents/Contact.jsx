@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import emailjs from '@emailjs/browser';
 import { 
-  FaEnvelope, FaPhone, FaMapMarkerAlt, FaGithub, FaLinkedin, FaTwitter, 
+  FaEnvelope, FaPhone, FaMapMarkerAlt, FaGithub,
   FaPaperPlane, FaCheckCircle, FaExclamationCircle 
 } from 'react-icons/fa';
 
@@ -31,7 +30,7 @@ const Contact = () => {
       await new Promise((resolve) => setTimeout(resolve, 1500));
       setStatus('success');
       setFormData({ name: '', email: '', subject: '', message: '' });
-    } catch (err) {
+    } catch {
       setStatus('error');
     } finally {
       setIsSubmitting(false);
@@ -66,9 +65,7 @@ const Contact = () => {
   ];
 
   const socials = [
-    { icon: <FaGithub />, href: "https://github.com/yourusername", label: "GitHub", color: "hover:text-white hover:border-white/50" },
-    { icon: <FaLinkedin />, href: "https://linkedin.com/in/yourusername", label: "LinkedIn", color: "hover:text-blue-400 hover:border-blue-500/50" },
-    { icon: <FaTwitter />, href: "https://twitter.com/yourusername", label: "Twitter", color: "hover:text-cyan-400 hover:border-cyan-500/50" },
+    { icon: <FaGithub />, href: "https://github.com/ghufranwahid5-netizen", label: "GitHub", color: "hover:text-white hover:border-white/50" },
   ];
 
   return (

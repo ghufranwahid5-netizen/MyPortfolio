@@ -13,6 +13,8 @@ import {
   Send,
 } from 'lucide-react';
 
+const currentYear = new Date().getFullYear();
+
 /* ---------- Local brand icon SVGs (brand icons were removed from lucide-react v1.0) ---------- */
 const GithubIcon = ({ size = 18, className = '' }) => (
   <svg
@@ -240,7 +242,7 @@ const Navbar = () => {
               {/* Desktop Socials */}
               <div className="hidden md:flex items-center gap-1 pr-2 border-r border-white/10">
                 <a
-                  href="https://github.com/"
+                  href="https://github.com/ghufranwahid5-netizen"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-white/10 transition-all duration-300 hover:-translate-y-0.5"
@@ -410,7 +412,7 @@ const Navbar = () => {
           >
             <div className="grid grid-cols-2 gap-3">
               <a
-                href="https://github.com/"
+                href="https://github.com/ghufranwahid5-netizen"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 py-3 rounded-xl bg-white/[0.05] border border-white/10 text-slate-300 hover:text-white hover:bg-white/10 transition-all text-sm font-medium"
@@ -439,7 +441,7 @@ const Navbar = () => {
             </a>
 
             <p className="text-center text-xs text-slate-500">
-              © {new Date().getFullYear()} YourName. All rights reserved.
+              © {currentYear} Ghufran Wahid. All rights reserved.
             </p>
           </div>
         </div>

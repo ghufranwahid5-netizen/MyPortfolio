@@ -3,7 +3,7 @@ import React from 'react';
 import Navbar from '../Compunents/Navbar';
 import Hero from '../Compunents/Hero';
 import Howami from '../Compunents/Howami';
-import Skill from '../Compunents/skill'
+import Skill from '../Compunents/skill';
 import Projects from '../Compunents/Projects';
 import Contact from '../Compunents/Contact';
 

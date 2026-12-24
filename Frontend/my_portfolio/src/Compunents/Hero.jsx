@@ -1,19 +1,18 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
-const Hero = () => {
-  // Skills list including your 3 years experience
-  const skills = [
-    "Full Stack Developer",
-    "3 Years Experience",
-    "Java",
-    "JavaFX",
-    "React",
-    "Tailwind CSS",
-    "React Native",
-    "Cyber Security"
-  ];
+const skills = [
+  "Full Stack Developer",
+  "3 Years Experience",
+  "Java",
+  "JavaFX",
+  "React",
+  "Tailwind CSS",
+  "React Native",
+  "Cyber Security"
+];
 
+const Hero = () => {
   // Typing Animation Logic
   const [currentSkillIndex, setCurrentSkillIndex] = useState(0);
   const [currentText, setCurrentText] = useState('');
@@ -42,7 +41,7 @@ const Hero = () => {
     }, typingSpeed);
 
     return () => clearTimeout(timeout);
-  }, [currentText, isDeleting, currentSkillIndex, skills]);
+  }, [currentText, isDeleting, currentSkillIndex]);
 
   return (
     <section className="relative min-h-screen bg-gray-950 flex items-center justify-center overflow-hidden px-6 lg:px-20 pt-20 font-sans">
